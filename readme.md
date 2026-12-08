@@ -1,6 +1,7 @@
+
 # Labyrinth | Прохождение лабиринтов для Samp-Rp
 
-[![Demo](assets/preview.png)](assets/preview.mp4)
+[<video src="https://github.com/user-attachments/assets/98266107-368e-4e8a-a24f-c9c46a7a6c46" controls></video>](https://github.com/user-attachments/assets/98266107-368e-4e8a-a24f-c9c46a7a6c46)
 
 ---
 
